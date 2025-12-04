@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "3fTK6Ia25vg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\alex.bnascimento2\\source\\repos\\Vamos ver noavmente\\Vamos ver noavmente\\Vamos ver noavmente.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\alex.bnascimento2\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
+  "logs": []
+}
